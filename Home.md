@@ -13,3 +13,5 @@ Squares actually allows any size bounding rectangle and allows you to give the l
 
 
 ***
+[Requirements and license](https://github.com/alfille/Squares/wiki/Platform-and-requirements)
+
