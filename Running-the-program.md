@@ -8,7 +8,7 @@ This solves the default 13x13 square packing.
 But perhaps you want something different, then you need to add command line options.
 
 For a list, use "-h"
-squares.py -h
+> python3 squares.py -h
 usage: squares.py [-h] [-m [MAXIMUM]] [-s] [-3] [-q] [N] [M] [O]
 
 Fit Squares in large Square (rectangle) -- find fewest needed. 2018 by Paul H
