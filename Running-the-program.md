@@ -16,15 +16,26 @@ usage: squares.py [-h] [-m [MAXIMUM]] [-s] [-3] [-q] [N] [M] [O]
 > Alfille
 
 > positional arguments:
+
 >   N                     Width of large box (default 13)
+
 >   M                     Height of large box (default Square)
+
 >   O                     Depth of large box (default Cube)
 
+
 > optional arguments:
+
 >   -h, --help            show this help message and exit
+
 >   -m [MAXIMUM], --maximum [MAXIMUM]
+
 >                         Maximum size of tiling square allowed
+
 >   -s, --show            Show the solutions graphically
+
 >   -3, --cube            3-D solution -- cubes
+
 >   -q, --quiet           Suppress more and more displayed info (can be
 >                         repeated)
+
